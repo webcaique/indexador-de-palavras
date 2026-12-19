@@ -1,5 +1,5 @@
 # Nome do projeto
-PROJ_NAME = ep-aed-1
+PROJ_NAME = word-indexer
 
 # Coleta dos arquivos .c
 C_SOURCE = $(wildcard src/*.c)
